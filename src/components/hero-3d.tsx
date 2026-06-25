@@ -6,6 +6,7 @@ interface Hero3DProps {
   sceneUrl?: string;
 }
 
+// Loads the 3D scene file locally from public/scene.splinecode to support offline mode
 export default function Hero3D({ 
   sceneUrl = "/scene.splinecode" 
 }: Hero3DProps) {
